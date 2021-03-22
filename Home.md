@@ -21,11 +21,12 @@ Phase II:
 * git push
 * insert user name and password
 
+Phase III:
 * cd ..
 * mkdir folder 2
 * cd foler2
 * git clone ........address of the rep
-* cd teaching_git
+* cd learning_git
 * ls
 * nano new_file2 
 * write something then press control x and yes
