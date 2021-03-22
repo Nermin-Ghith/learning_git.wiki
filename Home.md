@@ -26,9 +26,9 @@ Phase III:
 * mkdir folder 2
 * cd foler2
 * git clone ........address of the rep
-* cd learning_git
+* cd learning_git/
 * ls
-* nano new_file2 
+* nano new_file2.txt
 * write something then press control x and yes
 * git status
 * git add *
