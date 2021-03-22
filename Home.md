@@ -8,6 +8,7 @@ phase I:
 
 Phase II:
 
+* cd ..
 * cd learning_git/
 * ls
 * git status
