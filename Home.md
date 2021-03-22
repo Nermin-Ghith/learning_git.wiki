@@ -4,7 +4,7 @@ As a student, you need to perform the following:
 phase I:
 git config --global user.name ...
 git config --global user.email ....
-github clone https://github.com/Nermin-Ghith/teaching_git.git
+github clone https://github.com/Nermin-Ghith/learning_git.git
 
 Phase II:
 
